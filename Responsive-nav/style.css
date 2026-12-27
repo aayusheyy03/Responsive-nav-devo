@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgb(200, 197, 197);
+}
+
+.nova{
+    display: flex;
+    align-items: center;
+    gap: 5px;    
+}
+
+.nova h1{
+    border: 1px solid black;
+    padding: 5px 12px;
+    background-color: rgb(0, 0, 215);
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    color: black;
+    padding: 10px 25px;
+    position: sticky;
+    top: 0;
+    /* box-shadow: 1px 1px black; */
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.links a {
+    color: black;
+    text-decoration: none;
+    font-weight: 550;
+}
+
+.links a:hover{
+    color: rgb(0, 0, 215);
+    /* background-color: green; */
+}
+
+.up{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.sign{
+    font-size: 15px;
+    font-weight: 550;
+    padding: 12px 20px;
+    color: white;
+    background-color: rgb(0, 0, 215);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#bars {
+    display: none;
+    background: none;
+    color: black;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.content{
+    /* align-items: center; */
+    text-align: center;
+    padding: 120px 20px;
+    z-index: auto;
+}
+
+
+
+@media (max-width: 880px) {
+
+    #bars {
+        display: block;
+    }
+
+    .links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        align-items: flex-start;
+        width: 100%;
+        background-color: white;
+        padding: 20px;
+        gap: 20px;
+        transition: 1s all ease;
+    }
+
+    .links.active {
+        display: flex;
+    }
+}
